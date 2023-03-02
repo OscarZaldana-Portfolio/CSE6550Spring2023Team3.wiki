@@ -15,3 +15,28 @@ Build, run and manage applications across clouds, with the tools and frameworks 
 
 Visual Studio:
 The Visual Studio IDE is a creative launching pad that you can use to edit, debug, and build code, and then publish an app.
+
+Platforms:
+Amazon Appstore
+
+**Features:**
+Technical Requirements:
+Software engineering tools: Azure DevOps.(Boards, Pipeline, Repos, Test Plans, and Artifacts)
+App front-end technology: Unity.
+App back-end technology: Azure App Service.
+Business logic programming language: C#.
+User interface (UI) programming language: Unity.
+Integrated development environment (IDE): Visual Studio for Unity.
+Code repository: GitHub for Unity.
+Software engineering process: Agile process, DevOps methods.
+Software engineering team: Agile team.
+Cloud PaaS: Azure App Service.
+Azure serverless functions
+Google AdMob in-app ads.
+Nuget Packages.
+
+**Game Algorithm:**
+Start
+Install the game in your android/IOS
+A Lucas & Friends screen appears as soon as the game begins with a pleasant music in the
+backgroun
