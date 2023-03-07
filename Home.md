@@ -1,6 +1,8 @@
 Welcome to the CSE6550Spring2023Team3 wiki!
 Math Kids with Rabbit 
 
+**************************************************************************HOME**************************************************************************
+
 **About this app:**
 
 Math Kids with Rabbit – is a game that will help children learn the mathematical concept of MULTIPLICATION,MULTIPLICATION PUZZLE,MULTIPLICATION FUN,MULTIPLICATION QUIZ,MULTIPLICATION PRACTICE. Math Kids includes unique hints that developers have developed to help users understand mathematical concepts. Any level of educational players can understand the concept because of its mixed math mode. And of course, it would be easy to teach math to kids because of its playful concept as well. 
