@@ -1,11 +1,11 @@
 Welcome to the CSE6550Spring2023Team3 wiki!
 Math Kids with Rabbit 
 
-About this app:
+**About this app:**
 
 Math Kids with Rabbit – is a game that will help children learn the mathematical concept of MULTIPLICATION,MULTIPLICATION PUZZLE,MULTIPLICATION FUN,MULTIPLICATION QUIZ,MULTIPLICATION PRACTICE. Math Kids includes unique hints that developers have developed to help users understand mathematical concepts. Any level of educational players can understand the concept because of its mixed math mode. And of course, it would be easy to teach math to kids because of its playful concept as well. 
 
-Software used:
+**Software used:**
 
 Unity:
 Unity Technologies is best known for the development of Unity, a licensed game engine used to create video games and other applications.
@@ -37,6 +37,11 @@ Nuget Packages.
 
 **Game Algorithm:**
 Start
-Install the game in your android/IOS
-A Lucas & Friends screen appears as soon as the game begins with a pleasant music in the
-backgroun
+1)Install the game in your android/IOS
+2)A Lucas & Friends screen appears as soon as the game begins with a pleasant music in the
+background.
+3)When you first enter the game, menu of math kids appears which consists of four panels. The four panels are Multiplication Puzzle, Multiplication Fun, Multiplication Quiz, Multiplication Practice.
+4)When you click on the Multiplication Puzzle, the game begins with puzzle tasks.
+5)When you click on the Multiplication Fun, the game begins with fun tasks.
+6)When you click on the Multiplication Quiz, the game begins with quiz tasks.
+7)When you click on the Multiplication Practice, the game begins with practice tasks. In this panel we also have an option to choose level accordingly as in beginner, intermediate, advanced.
