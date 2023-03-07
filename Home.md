@@ -37,11 +37,11 @@ Nuget Packages.
 
 **Game Algorithm:**
 Start
-1)Install the game in your android/IOS
+1)Install the game in your android/IOS <br>
 2)A Lucas & Friends screen appears as soon as the game begins with a pleasant music in the
-background.
-3)When you first enter the game, menu of math kids appears which consists of four panels. The four panels are Multiplication Puzzle, Multiplication Fun, Multiplication Quiz, Multiplication Practice.
-4)When you click on the Multiplication Puzzle, the game begins with puzzle tasks.
-5)When you click on the Multiplication Fun, the game begins with fun tasks.
-6)When you click on the Multiplication Quiz, the game begins with quiz tasks.
-7)When you click on the Multiplication Practice, the game begins with practice tasks. In this panel we also have an option to choose level accordingly as in beginner, intermediate, advanced.
+background. <br>
+3)When you first enter the game, menu of math kids appears which consists of four panels. The four panels are Multiplication Puzzle, Multiplication Fun, Multiplication Quiz, Multiplication Practice. <br>
+4)When you click on the Multiplication Puzzle, the game begins with puzzle tasks. <br>
+5)When you click on the Multiplication Fun, the game begins with fun tasks. <br>
+6)When you click on the Multiplication Quiz, the game begins with quiz tasks. <br>
+7)When you click on the Multiplication Practice, the game begins with practice tasks. In this panel we also have an option to choose level accordingly as in beginner, intermediate, advanced. <br>
