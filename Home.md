@@ -7,17 +7,17 @@ Math Kids with Rabbit – is a game that will help children learn the mathematic
 
 ****Software used:****
 
-Unity:
-Unity Technologies is best known for the development of Unity, a licensed game engine used to create video games and other applications. <br> <br> 
+**Unity:**
+Unity Technologies is best known for the development of Unity, a licensed game engine used to create video games and other applications. 
 
-Azure Services:
-Build, run and manage applications across clouds, with the tools and frameworks of choice. <br> <br> <br>
+**Azure Services:**
+Build, run and manage applications across clouds, with the tools and frameworks of choice. 
 
-Visual Studio:
-The Visual Studio IDE is a creative launching pad that you can use to edit, debug, and build code, and then publish an app.<br> <br> 
+**Visual Studio:**
+The Visual Studio IDE is a creative launching pad that you can use to edit, debug, and build code, and then publish an app.
 
-Platforms:
-Amazon Appstore <br> <br> <br>
+**Platforms:**
+Amazon Appstore <br> 
 
 ****Features:****
 **Technical Requirements**:<br>
