@@ -37,7 +37,7 @@ Azure serverless functions<br>
 Google AdMob in-app ads.<br>
 Nuget Packages.<br>
 
-**Game Algorithm:**
+**Game Algorithm:**<br>
 1)Start <br> 
 2)Install the game in your android/IOS <br>
 3)A Lucas & Friends screen appears as soon as the game begins with a pleasant music in the
