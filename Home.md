@@ -5,22 +5,22 @@ Math Kids with Rabbit
 
 Math Kids with Rabbit – is a game that will help children learn the mathematical concept of MULTIPLICATION,MULTIPLICATION PUZZLE,MULTIPLICATION FUN,MULTIPLICATION QUIZ,MULTIPLICATION PRACTICE. Math Kids includes unique hints that developers have developed to help users understand mathematical concepts. Any level of educational players can understand the concept because of its mixed math mode. And of course, it would be easy to teach math to kids because of its playful concept as well. 
 
-**Software used:**
+****Software used:****
 
 Unity:
-Unity Technologies is best known for the development of Unity, a licensed game engine used to create video games and other applications.
+Unity Technologies is best known for the development of Unity, a licensed game engine used to create video games and other applications. <br> <br> 
 
 Azure Services:
-Build, run and manage applications across clouds, with the tools and frameworks of choice.
+Build, run and manage applications across clouds, with the tools and frameworks of choice. <br> <br> <br>
 
 Visual Studio:
-The Visual Studio IDE is a creative launching pad that you can use to edit, debug, and build code, and then publish an app.
+The Visual Studio IDE is a creative launching pad that you can use to edit, debug, and build code, and then publish an app.<br> <br> 
 
 Platforms:
-Amazon Appstore
+Amazon Appstore <br> <br> <br>
 
-**Features:**
-Technical Requirements:
+****Features:****
+**Technical Requirements**:<br>
 Software engineering tools: Azure DevOps.(Boards, Pipeline, Repos, Test Plans, and Artifacts) <br>
 App front-end technology: Unity. <br>
 App back-end technology: Azure App Service. <br>
